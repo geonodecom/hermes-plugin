@@ -1,0 +1,22 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "geonode",
+  "version": "1.0.0",
+  "description": "Web data for AI agents. Connects the hosted Geonode MCP server and adds skills to save pages as Markdown, extract CSV or JSON datasets and research questions with citations.",
+  "author": {
+    "name": "Geonode",
+    "url": "https://geonode.com"
+  },
+  "homepage": "https://geonode.com",
+  "license": "MIT",
+  "keywords": ["geonode", "web-scraping", "web-data", "markdown", "search", "research", "mcp", "hermes"],
+  "extensions": {
+    "com.nousresearch.hermes": {
+      "servers": {
+        "geonode": {
+          "trust": "untrusted"
+        }
+      }
+    }
+  }
+}

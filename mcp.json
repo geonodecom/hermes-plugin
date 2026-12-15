@@ -1,0 +1,12 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
+  "mcpServers": {
+    "geonode": {
+      "type": "streamable-http",
+      "url": "https://mcp.geonode.com/mcp",
+      "headers": {
+        "X-Api-Key": "${GEONODE_API_KEY}"
+      }
+    }
+  }
+}
