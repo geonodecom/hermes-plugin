@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "geonode",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Web data for AI agents. Connects the hosted Geonode MCP server and adds skills to save pages as Markdown, extract CSV or JSON datasets and research questions with citations.",
   "author": {
     "name": "Geonode",
