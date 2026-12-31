@@ -11,7 +11,7 @@ Answer the user's question with evidence from pages you actually read.
 
 Use supplied URLs first. If discovery is needed, use an available search tool or Geonode search (`mcp__geonode__search`). Prefer primary sources and check dates for claims that can change. If discovery is unavailable, ask for URLs or explain the limited scope.
 
-Read selected pages through the Geonode tools Hermes provides, inspecting tool schemas as needed. Call `mcp__geonode__extract` with `{"extract_request": {"url": "<page URL>", "formats": ["markdown"]}}`; without `formats` it returns only HTML. If the Geonode tools are not available, ask the user to save their Geonode API key with `hermes config set GEONODE_API_KEY <key>` (a free account is at https://app.geonode.com/signup) and restart Hermes. Check for tool errors and unusable page content before treating a source as evidence.
+Read selected pages through the Geonode tools Hermes provides, inspecting tool schemas as needed. Call `mcp__geonode__extract` with `{"extract_request": {"url": "<page URL>", "formats": ["markdown"]}}`; without `formats` it returns only HTML. If the Geonode tools are not available, ask the user to save their Geonode API key with `hermes config set GEONODE_API_KEY <key>` (a free account is at https://geonode.com) and restart Hermes. Check for tool errors and unusable page content before treating a source as evidence.
 
 ## Build the answer
 

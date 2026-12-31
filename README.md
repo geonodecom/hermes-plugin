@@ -23,7 +23,7 @@ Portable packages are installed disabled, so enable it in the profile you chat f
 
 ## Connect your Geonode account
 
-The plugin sends your Geonode API key in the `X-Api-Key` header. [Create a free Geonode account](https://app.geonode.com/signup), copy your API key and save it to the active Hermes profile:
+The plugin sends your Geonode API key in the `X-Api-Key` header. [Create a free Geonode account](https://geonode.com), copy your API key and save it to the active Hermes profile:
 
 ```bash
 hermes config set GEONODE_API_KEY your-key
@@ -47,4 +47,4 @@ Ask in plain language, for example: "Fetch https://example.com with Geonode and 
 - **Credentials.** The plugin stores nothing. The key lives in your Hermes profile.
 - **Telemetry.** None.
 
-See the [Geonode privacy policy](https://geonode.com/privacy-policy). Questions: [contact Geonode](https://geonode.com/contact). [Documentation](https://docs.geonode.com) · [Try Geonode for free](https://app.geonode.com/signup) · MIT license
+See the [Geonode privacy policy](https://geonode.com/privacy-policy). Questions: [contact Geonode](https://geonode.com/contact). [Documentation](https://docs.geonode.com) · [Try Geonode for free](https://geonode.com) · MIT license
